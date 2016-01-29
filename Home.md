@@ -3,7 +3,7 @@ Welcome to the json2form.php wiki!
 Here you will learn how to use my function and it's history.
 I really hope шt will be interesting and useful for you.
 
-# How  looks json file
+# How  looks .json file
 > for the first time we will create the registration form
 
 <pre>
